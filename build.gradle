@@ -38,3 +38,14 @@ test {
     systemProperty "cucumber.filter.tags",
             System.getProperty("cucumber.filter.tags")
 }
+task sasLab(type: Test) {
+    useJUnit()
+
+    testClassesDirs = sourceSets.test.output.classesDirs
+    classpath = sourceSets.test.runtimeClasspath
+
+    include '**/*RunnerTest.class'
+
+    systemProperty "cucumber.filter.tags",
+            System.getProperty("cucumber.filter.tags")
+}
