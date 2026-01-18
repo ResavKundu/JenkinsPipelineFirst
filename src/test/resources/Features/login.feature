@@ -4,6 +4,7 @@ Feature: Login with Excel data
     Given browser is open
     And user is on login page
 
+    @raj123
   Scenario: Login using Excel data
     When user enters credentials from Excel
     And And user click on login

@@ -32,10 +32,9 @@ dependencies {
     testImplementation 'io.cucumber:cucumber-core:7.31.0'
 }
 
-task loginPipeline(type:Test){
-    include '**/src/test/java/runner/TestRunner.java'
-}
-
 test {
     useJUnit()
+    include '**/*RunnerTest.class'
+    systemProperty "cucumber.filter.tags",
+            System.getProperty("cucumber.filter.tags")
 }
